@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+  <groups>
+  		<run>
+  			<include name="login"/>
+  		</run>
+  	</groups>
+    <classes>
+      <class name="com.maples.testcases.ProductSearchTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

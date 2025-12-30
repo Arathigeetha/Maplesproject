@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+  <groups>
+  <run>
+  <include name="run"/>
+  </run>
+  </groups>
+    <classes>
+      <class name="com.maples.testcases.AccountDetailsTest"/>
+      <class name="com.maples.testcases.CategoryTest"/>"
+      <class name="com.maples.testcases.WishlistRemoveItemTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
